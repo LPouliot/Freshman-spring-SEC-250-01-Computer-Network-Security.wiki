@@ -32,8 +32,12 @@ The Evolution of the Computer and Information Security:
 * The growth of the web has been phenomenal. More people are communicating online today than any other medium. More shoppers buy and sell online today than in any other retail store. The rapid growth of the web and web usage has brought about many innovative developments. The web has several layers of technologies that all work together to deliver communication to the user.
 
 The Role of a Security Program:
-* A lack of awareness is one of the prime reasons for not adhering to requisite security guidelines and consequential security breaches.
-* 
+* A lack of awareness is one of the prime reasons for not adhering to required security guidelines and consequential security breaches.
+* Awareness is the number one step in ensuring security, both physical security and information security. Awareness ensures that the chances or risks of vulnerability and threats to security are reduced considerably. 
+* It is not enough that such a security program is in place and is conducted only once for the entire organization. Need to have constant changes.
+* All programs should take into account the risks the organization is currently undertaking and the controls they have painstakingly put in place for any security violation which defeats the very purpose of such controls. Strong audits/assessments/compliance checks to ensure compliance with the policies, processes, and instructions of the company towards its security are to be adhered to without fail.
+
+
 
 
 

@@ -15,5 +15,10 @@ Why is Security Important?:
 * Oftentimes, users and entities may not apply the corrective actions immediately, either because of a lack of appreciation of the gravity of the issue, because of ignorance, or because of other priorities. 
 
 What if You Do Not Care About Security?:
-* 
+* With advanced technologies at the disposal of many people, it is only a matter of time before people are robbed or their reputation is tarnished.
+* There are instances of Automated Teller Machines (ATMs) being towed away or otherwise hacked by thieves. There are many instances where information has been stolen from emails, laptops, or cell phones and used to blackmail the owners.
+* Instances of hacking into banking accounts and initiating transactions or hacking into systems and obtaining a credit card or debit card-related information or credentials such as a PIN or Telephonic PIN and misusing them.
+* Social engineering attacks, where attackers befriend persons and later misuse the information or relationship obtained, are becoming common. Same with phishing attacks. 
+* Malicious software attacks through links or attachments in emails, through add-ins to the browser, or through the download of free applications or games are common.
+
 

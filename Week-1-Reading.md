@@ -21,4 +21,15 @@ What if You Do Not Care About Security?:
 * Social engineering attacks, where attackers befriend persons and later misuse the information or relationship obtained, are becoming common. Same with phishing attacks. 
 * Malicious software attacks through links or attachments in emails, through add-ins to the browser, or through the download of free applications or games are common.
 
+The Evolution of the Computer and Information Security:
+* The initial need was to physically protect the mainframe computers, which were used to crack the encrypted messages used during the world wars. Physical security was provided through security guards, identification cards, badges, keys, and other means.
+* ARPAnet, the precursor to the Internet, was started with the intent of sharing data between remote locations.  However, as the days progressed and more data and more people came onto ARPAnet, linking many computers, the need for information security increased.
+* MULTICS (Multiplexed Information and Computing Services) operating system, true to its name, facilitated many different users to access the system simultaneously. The MULTICS was a research project started at MIT in 1964 and sponsored by Honeywell, GE, and MIT that allowed multi-user capability serving thousands in academic and research communities.
+* Ken Thomson from Bell Labs liked the MULTICS system but felt it was too complex and the same idea could be implemented more simply. In 1969, he wrote the first version of Unix, called UNICS (Uniplexed Operating and Computing Systems).In 1973, Ken Thomson and Denise Ritchie wrote the first C compiler and rewrote Unix in C.
+* Unix became an ideal operating system for connecting different systems and providing e-mail services. It supported the TCP/IP protocol for computer communication. It also provided security features like user authentication mechanisms through user ID and password, different levels of access, and restrictions at the file level.
+* In the mid-1970s, the invention of microprocessors led to a new age of computing with the introduction of Personal Computers (PCs). The 1980s gave rise to wider computer communication through the interconnection of personal computers, mainframe computers, and minicomputers.
+* Tim Berners Lee wrote the first web page and the first web server.7 He designed the World Wide Web (WWW) to link and share news, documents, and data anywhere in the network.
+* The growth of the web has been phenomenal. There are more people communicating online today than any other medium. More shoppers buy and sell online today than in any other retail store. The rapid growth of the web and web usage has brought about many innovative developments. The web has several layers of technologies that all work together to deliver communication to the user.
+
+
 

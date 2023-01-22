@@ -29,7 +29,11 @@ The Evolution of the Computer and Information Security:
 * Unix became an ideal operating system for connecting different systems and providing e-mail services. It supported the TCP/IP protocol for computer communication. It also provided security features like user authentication mechanisms through user ID and password, different levels of access, and restrictions at the file level.
 * In the mid-1970s, the invention of microprocessors led to a new age of computing with the introduction of Personal Computers (PCs). The 1980s gave rise to wider computer communication through the interconnection of personal computers, mainframe computers, and minicomputers.
 * Tim Berners Lee wrote the first web page and the first web server.7 He designed the World Wide Web (WWW) to link and share news, documents, and data anywhere in the network.
-* The growth of the web has been phenomenal. There are more people communicating online today than any other medium. More shoppers buy and sell online today than in any other retail store. The rapid growth of the web and web usage has brought about many innovative developments. The web has several layers of technologies that all work together to deliver communication to the user.
+* The growth of the web has been phenomenal. More people are communicating online today than any other medium. More shoppers buy and sell online today than in any other retail store. The rapid growth of the web and web usage has brought about many innovative developments. The web has several layers of technologies that all work together to deliver communication to the user.
+
+The Role of a Security Program:
+* A lack of awareness is one of the prime reasons for not adhering to requisite security guidelines and consequential security breaches.
+* 
 
 
 

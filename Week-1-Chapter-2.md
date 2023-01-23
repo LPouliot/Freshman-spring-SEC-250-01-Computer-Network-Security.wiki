@@ -23,7 +23,7 @@ World Wars and Their Influence on the Field of Security:
 * In the interest that secrets are preserved and conveyed safely, new ways of securing the information were explored, invented, and practiced.
 * Many of today’s security practices originated somewhere during the world wars.
 
-Chapter Summary
+Chapter Summary:
 
 * We explored security issues from the days of telephony and discussed how a class of people known as the “phreakers” tried to exploit the weaknesses in telephone systems. We also discussed how the telephonic lines allowed the computers to be connected and how those who could exploit the telephone lines continued to hack into computers with this knowledge. We also looked at how bulletin boards and the information on these bulletin boards were misused. We made a passing reference to some of the legendary hackers and how the increasing threats to computer security led to the CERT initiative.
 * We also explored both verbal communication and non-verbal communication. We looked at how secret communications were being conveyed through a coded language using Caesar cipher from the days of Julius Caesar. We also discussed how, with the advent of telegraphs and radio, the need for coding these messages was necessary to protect confidentiality of these messages.

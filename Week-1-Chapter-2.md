@@ -30,3 +30,7 @@ Chapter Summary:
 We briefly touched upon how the world wars necessitated the securing of messages being relayed and mentioned that most of the current security practices have had their base on the security practices commenced during the world wars. We further explored how the Enigma cipher machine helped Germans in World War II to encode their military messages securely and how the breaking of the Enigma code led to the shortening of World War II.
 We introduced the code breakers and discussed how a great Polish mathematician by the name of Alan M. Turing broke the Enigma code, thus shortening World War II.
 * We discussed two famous categories of computer hackers: the “phreakers” and the “hackers”. We introduced one of history’s most famous phreakers, John Draper, who was an expert at hacking and misusing telephone lines. We also discussed one of the most famous hackers, Kevin Mitnick, who could break into almost any computer, including those of big names like DEC, Motorola, and SUN. Additionally, we discussed WikiLeaks, which is a recent phenomenon in the field of computer security and we explained how WikiLeaks brought to the forefront many political secrets.
+
+Citation:
+
+Apress. “CHAPTER 2 History of Computer Security.” Champlain College Library, 2014, https://learning-oreilly-com.cobalt.champlain.edu/library/view/the-infosec-handbook/9781430263838/9781430263821_Ch02.xhtml. 

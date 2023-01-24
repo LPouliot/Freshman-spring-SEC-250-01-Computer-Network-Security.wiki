@@ -37,7 +37,8 @@ The Role of a Security Program:
 * It is not enough that such a security program is in place and is conducted only once for the entire organization. Need to have constant changes.
 * All programs should take into account the risks the organization is currently undertaking and the controls they have painstakingly put in place for any security violation which defeats the very purpose of such controls. Strong audits/assessments/compliance checks to ensure compliance with the policies, processes, and instructions of the company towards its security are to be adhered to without fail.
 
-
+Citation:
+Apress. “CHAPTER 1 Introduction to Security.” Champlain College Library, 2014, https://learning-oreilly-com.cobalt.champlain.edu/library/view/the-infosec-handbook/9781430263838/9781430263821_Ch01.xhtml.  
 
 
 

@@ -50,6 +50,10 @@ Important information security roles and responsibilities:
 ![Screenshot_20230130_095227](https://user-images.githubusercontent.com/113251856/215650728-6d68001f-3710-46e7-b096-cfc434992104.png)
 ![Screenshot_20230130_095235](https://user-images.githubusercontent.com/113251856/215650735-3f3cd14f-1bd4-41ab-b818-0b95d9a17934.png)
 
+Important Note:
+- The CIA triad is one of the most important models of information security which specifies the important properties or characteristics of information assets, without which, an understanding of information security is not possible. However, the importance of the CIA triad has increased in recent years because of the way we input, transfer, or store information. Mainly, “confidentiality” has taken a bigger beating compared to the other properties.
+![Screenshot_20230130_095559](https://user-images.githubusercontent.com/113251856/215651257-965218d6-9d95-4c55-a4e9-3ece8eb1cda1.png)
+
 
 
 Chapter Summary

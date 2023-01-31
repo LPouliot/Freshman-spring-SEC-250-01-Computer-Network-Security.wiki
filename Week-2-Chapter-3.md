@@ -12,4 +12,5 @@ Introduction:
 - **Communications Security,** securing communications through the use of various mechanisms, can be considered broadly as a part of Network Security. Secure routing mechanisms, secure session mechanisms, and secure encryption mechanisms may be considered as part of Communications Security.
 - **Software Security,** which broadly deals with the Operating System Security, the Application Security, and the security of software utilities/tools, including the security of tools used to provide information security.
 - **Human or personnel security**, Keeping personnel motivated, making them aware of the information security risks, and involving them in the implementation of the same is an important aspect of information security that cannot be forgotten at any cost.
+
 ![Screenshot_20230130_092736](https://user-images.githubusercontent.com/113251856/215646203-bdee06a5-b30c-4a6c-a513-cddf7bc9a232.png)

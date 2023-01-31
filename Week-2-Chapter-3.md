@@ -36,6 +36,21 @@ Security Frameworks that are provided by various standards or models or methodol
 - An Information Security Management Systems Framework provided by Information Technology – security techniques – information security management systems – requirements (ISO/IEC 27001:2013) supported by Information Technology – security techniques – code of practice for information security controls (ISO/IEC 27002:2013) and related standards.
 NIST Special Publication 800-39: Managing Information Security Risk: Organization, Mission, and Information System View complemented by 800-53 Revision 4: Security and Privacy Controls for Federal Information Systems and Organizations.
 SABSA® ( SABSA® is a registered trademark of The SABSA Institute which governs and co-ordinates the worldwide development of the SABSA Method.)
+- NIST Special Publication 800-39: Managing Information Security Risk: Organization, Mission, and Information System View complemented by 800-53 Revision 4: Security and Privacy Controls for Federal Information Systems and Organizations.
+- SABSA® ( SABSA® is a registered trademark of The SABSA Institute which governs and co-ordinates the worldwide development of the SABSA Method.)
+
+Pillars of Security:
+![Screenshot_20230130_094823](https://user-images.githubusercontent.com/113251856/215650090-2674dffb-e52a-48a8-81ee-d59b702cb66b.png)
+
+Important information security roles and responsibilities:
+![Screenshot_20230130_095156](https://user-images.githubusercontent.com/113251856/215650708-9d448b39-4561-418f-bf64-62e5d24372b5.png)
+![Screenshot_20230130_095206](https://user-images.githubusercontent.com/113251856/215650712-962fa598-a89c-4f5f-9c66-5eb4de056e27.png)
+![Screenshot_20230130_095217](https://user-images.githubusercontent.com/113251856/215650721-2f8d8632-ce21-4ea8-a2e3-479de1fcc345.png)
+![Screenshot_20230130_095227](https://user-images.githubusercontent.com/113251856/215650728-6d68001f-3710-46e7-b096-cfc434992104.png)
+![Screenshot_20230130_095235](https://user-images.githubusercontent.com/113251856/215650735-3f3cd14f-1bd4-41ab-b818-0b95d9a17934.png)
+
+
+
 Chapter Summary
 
 - In this chapter, we attempted to lay a strong foundation for the next few chapters. We explored four important layers of information security, namely Physical Security (which includes Hardware Security), Network Security (which includes Communications Security), Software Security (which includes Operating System Security, Applications Security and Security of Utilities/Tools), and Human Security (which is people) related. We saw how each of these layers contribute to overall information security at any organization. We also saw how the policies, procedures, and processes contribute to the overall scheme of information security. Through a context diagram, we also depicted various important controls of each of these layers.

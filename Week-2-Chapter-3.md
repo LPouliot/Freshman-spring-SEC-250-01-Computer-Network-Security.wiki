@@ -40,6 +40,7 @@ SABSA® ( SABSA® is a registered trademark of The SABSA Institute which governs
 - SABSA® ( SABSA® is a registered trademark of The SABSA Institute which governs and co-ordinates the worldwide development of the SABSA Method.)
 
 Pillars of Security:
+
 ![Screenshot_20230130_094823](https://user-images.githubusercontent.com/113251856/215650090-2674dffb-e52a-48a8-81ee-d59b702cb66b.png)
 
 Important information security roles and responsibilities:

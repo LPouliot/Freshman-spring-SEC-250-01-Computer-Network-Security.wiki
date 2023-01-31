@@ -2,7 +2,7 @@
 ## **Chapter Two: Key Concepts and Principles**
 
 Introduction:
-* Information security refers to the processes and methodologies that are designed to protect sensitive information or data from unauthorized access, use, and misuse, disclosure, modification, destruction, or disruption.
+* Information security refers to the processes and methodologies that are designed to protect sensitive information or data from unauthorized access, use, misuse, disclosure, modification, destruction, or disruption.
 - The terms “information security,” “computer security,” “data security,” and “information assurance” are frequently used interchangeably. 
 - Protect the Confidentiality, Integrity, and Availability (CIA) of data.
 - **Physical Security ** is still a significant part of any security system and cannot be ignored as it is an important line of defense for most organizations.
@@ -17,4 +17,12 @@ Introduction:
 
 Security Threats:
 
-- 
+- The threat can be from ‘insiders’ who are within the organization, or from outsiders who are outside the organization. Studies show that 80% of security incidents are coming from insiders.
+- One of the important ways they are categorized is based on the “origin of threat,” namely external threats and internal threats.
+
+External and Internal Threats:
+
+- **External:** Originate from outside the organization, primarily from the environment in which the organization operates.
+- physical threats, network security threats, communication threats, human threats, software threats, and legal threats. 
+- **Internal:** Primary contributors to internal threats are employees, contractors, or suppliers to whom work is outsourced.
+

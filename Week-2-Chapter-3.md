@@ -69,4 +69,5 @@ We discussed the CIA triad (which was the traditionally accepted model of inform
 - We suggested one approach for effectively implementing information security in any organization, that is, both a new organization and an existing organization. We elaborated upon the need for risk assessment and the various frameworks for risk assessment, importance of appropriate planning, and the need for having robust information security architecture, periodical gap analysis, and the need for execution discipline in operations, the importance of regular monitoring, the importance of legal compliance and periodic audits, and crisis management.
 
 Citation:
+
 Apress. “CHAPTER 3 Key Concepts and Principles.” Champlain College Library, 2014, https://learning-oreilly-com.cobalt.champlain.edu/library/view/the-infosec-handbook/9781430263838/9781430263821_Ch03.xhtml#Sec41. 

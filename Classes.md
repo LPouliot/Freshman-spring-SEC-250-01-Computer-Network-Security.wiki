@@ -1,5 +1,8 @@
-## Week 1: Lab & Assignment
+## Week 1: Introduction
 [Chapter 1 Reading](https://github.com/LPouliot/Freshman-spring-SEC-250-01-Computer-Network-Security/wiki/Week-1-Chapter-1)
 
 [Chapter 2 Reading](https://github.com/LPouliot/Freshman-spring-SEC-250-01-Computer-Network-Security/wiki/Week-1-Chapter-2)
 ***
+
+## Week 2: Key Concepts and Principles
+

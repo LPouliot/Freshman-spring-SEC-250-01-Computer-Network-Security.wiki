@@ -26,3 +26,6 @@ External and Internal Threats:
 - physical threats, network security threats, communication threats, human threats, software threats, and legal threats. 
 - **Internal:** Primary contributors to internal threats are employees, contractors, or suppliers to whom work is outsourced.
 
+![Screenshot_20230130_093710](https://user-images.githubusercontent.com/113251856/215648404-64d1ed64-d6ba-4810-b197-0776f19769da.png)
+![Screenshot_20230130_093749](https://user-images.githubusercontent.com/113251856/215648519-d6031576-2e24-43df-9c67-5bf536825808.png)
+![Screenshot_20230130_093816](https://user-images.githubusercontent.com/113251856/215648571-eac1cf50-f53b-4c35-9ce8-9a6e68718a73.png)

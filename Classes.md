@@ -8,3 +8,6 @@
 [Chapter 3 Reading](https://github.com/LPouliot/Freshman-spring-SEC-250-01-Computer-Network-Security/wiki/Week-2-Chapter-3)
 
 ***
+
+## Week 3: Access Controls
+

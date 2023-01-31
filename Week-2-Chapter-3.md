@@ -30,6 +30,12 @@ External and Internal Threats:
 ![Screenshot_20230130_093749](https://user-images.githubusercontent.com/113251856/215648519-d6031576-2e24-43df-9c67-5bf536825808.png)
 ![Screenshot_20230130_093816](https://user-images.githubusercontent.com/113251856/215648571-eac1cf50-f53b-4c35-9ce8-9a6e68718a73.png)
 
+![Screenshot_20230130_094328](https://user-images.githubusercontent.com/113251856/215649402-b7bf25a0-92c0-4808-8c35-7a78f2aabc7e.png)
+
+Security Frameworks that are provided by various standards or models or methodologies"
+- An Information Security Management Systems Framework provided by Information Technology – security techniques – information security management systems – requirements (ISO/IEC 27001:2013) supported by Information Technology – security techniques – code of practice for information security controls (ISO/IEC 27002:2013) and related standards.
+NIST Special Publication 800-39: Managing Information Security Risk: Organization, Mission, and Information System View complemented by 800-53 Revision 4: Security and Privacy Controls for Federal Information Systems and Organizations.
+SABSA® ( SABSA® is a registered trademark of The SABSA Institute which governs and co-ordinates the worldwide development of the SABSA Method.)
 Chapter Summary
 
 - In this chapter, we attempted to lay a strong foundation for the next few chapters. We explored four important layers of information security, namely Physical Security (which includes Hardware Security), Network Security (which includes Communications Security), Software Security (which includes Operating System Security, Applications Security and Security of Utilities/Tools), and Human Security (which is people) related. We saw how each of these layers contribute to overall information security at any organization. We also saw how the policies, procedures, and processes contribute to the overall scheme of information security. Through a context diagram, we also depicted various important controls of each of these layers.

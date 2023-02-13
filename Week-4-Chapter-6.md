@@ -2,7 +2,7 @@
 ## **Chapter Six: Application and Web Security**
 
 ### **Link to Chapter:** https://learning-oreilly-com.cobalt.champlain.edu/library/view/the-infosec-handbook/9781430263838/9781430263821_Ch06.xhtml#Sec36 
-## **It was way too long to compress **
+### **(It was way too long to compress)**
 
 ### **Chapter Summary:**
 

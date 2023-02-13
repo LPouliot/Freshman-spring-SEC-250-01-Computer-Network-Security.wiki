@@ -98,10 +98,17 @@
 
 * Operations can be read, written, deleted, modified, edited, and executed. ABAC allows policies, subjects, or objects to be created and managed separately yet relating them dynamically during the granting of access.
 
-* ABAC is not as simple and straight forward to implement. It is complex but very useful in providing better access controls. Some of the examples of ABAC are: Extensible Access Control Markup Language (XACML) and the Next Generation Access Control standard
+* ABAC is not as simple and straight forward to implement. It is complex but very useful in providing better access controls. Some examples of ABAC are: Extensible Access Control Markup Language (XACML) and the Next Generation Access Control standard
 
 ![image](https://user-images.githubusercontent.com/113251856/218515697-fbccdc64-c874-4b5b-8b54-0bc0a4cd2ad0.png)
 
 ### **Chapter Summary:**
 
-* 
+* We examined what authentication and authorization mean. We explored the importance of access controls and the need for an access control in the context of confidentiality and integrity requirements.
+
+* We described the different access control types like network access, system access, and data access. Furthermore, we specified the three layers of access controls: administrative layer, technical (logical) layer, and the physical layer. Each of these layers serve as important mechanisms to control access to valuable information. Then, important access control methods like Discretionary Access Control (DAC), Mandatory Access Control (MAC), Role Based Access Control (RBAC), and Attribute Based Access Control (ABAC) were explored. Where required, the pros and cons of these are explained.
+
+* We discussed how the effective access controls can be implemented technically. Access Control Lists, AAA Framework, RADIUS and TACAS+, LDAP and Active Directory, and the IDAM Framework were explained in detail with supporting diagrams. Single Sign-On (SSO) as an important component of IDAM Framework was also explained.
+
+### **Citation:**
+

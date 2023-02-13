@@ -23,4 +23,38 @@
 
 ### **Who Can Access the Data?**
 
-* 
+* Accessed by different types of users within an organization – the data owner, database administrator, data architect, and vendors.
+
+* “data integrity” means to ensure that the data being entered into the database is accurate and consistent.
+
+* The database designer/database administrator designs appropriate table structures, relations, and views and sets certain rules on them to ensure proper access to, and integrity of, data.
+
+* There is no doubt that there are more definitions and meanings for “data integrity,” but they all mean the same thing – how or who accesses the information/data, and how information/data access can be protected and monitored.
+
+*  Generating checksums, file integrity software, and encryption are types of protecting Data Integrity. 
+
+* Checksum computes the sum of total digital data. This checksum is verified at both ends of the transmission. If there is no data integrity loss, then the checksum should be the same at both ends.
+
+### **Access Control:**
+
+### **Authentication and Access Control Layers:**
+
+### **Discretionary Access Control (DAC):**
+
+### **Mandatory Access Control (MAC)**
+
+### **Role-Based Access Control (RBAC):**
+
+### **Attribute-Based Access Control:**
+
+### **Access Control Lists (ACLs):**
+
+### **File System ACLs:**
+
+### **Network ACLs:**
+
+### **AAA Framework:**
+
+### **IDAM:**
+
+### **Chapter Summary:**

@@ -76,8 +76,32 @@
 
 ### **Role-Based Access Control (RBAC):**
 
-* 
+* Access control is granted based on the roles and responsibilities of an individual working in the organization, that is, on a “need-to-do” or a “need-to-use”
+
+* A customer service representative might require access to payment status, shipping details, or previous order history, in order to assist customers and may have “read” only access to such data as he is not required to modify these.
+
+* An RBAC is the best system for a company that has a high employee turnover.
+
+![Screenshot_20230213_112849](https://user-images.githubusercontent.com/113251856/218515153-df4b98a2-c944-4080-9eb4-1b9f7bdcd24b.png)
 
 ### **Attribute-Based Access Control (ABAC):**
 
+* Access can be granted using attributes – subject attributes like identity, roles; object attributes like device name, file, record, table, applications, programs, and network; environment conditions like location, and time. 
+
+* When the role assigned to a subject is used as the single attribute to control access.
+
+* An Attribute Based Access Control (ABAC) provides access on the basis of multiple attributes.
+
+* “an access control method where subject requests to perform operations on objects are granted or denied based on assigned attributes of the subject, assigned attributes of the object, environmental conditions, and a set of policies that are specified in terms of those attributes and conditions.”
+
+* ABAC can dynamically check for various rules based on the subjects, objects, and other attributes specified and decide on granting access depending on a set of rules or policies specified in terms of those attributes and conditions.
+
+* Operations can be read, written, deleted, modified, edited, and executed. ABAC allows policies, subjects, or objects to be created and managed separately yet relating them dynamically during the granting of access.
+
+* ABAC is not as simple and straight forward to implement. It is complex but very useful in providing better access controls. Some of the examples of ABAC are: Extensible Access Control Markup Language (XACML) and the Next Generation Access Control standard
+
+![image](https://user-images.githubusercontent.com/113251856/218515697-fbccdc64-c874-4b5b-8b54-0bc0a4cd2ad0.png)
+
 ### **Chapter Summary:**
+
+* 

@@ -1,13 +1,13 @@
 # Notes:
 ## **Chapter One: Introduction to Security**
 
-### **What is Security?: **
+### **What is Security?:**
 
 * Security, in simple terms, is protecting what you or others have. This same idea applies to government departments, agencies, companies, institutes, and so on, irrespective of their size or function.
 * The security of not only physical assets but of non-physical assets as well is essential. 
 * Non-Physical: confidential information and data, intellectual property, research data with the potential of high-value realization and high investment, and the security of customers or end users while using systems.
 
-### **Why is Security Important?: **
+### **Why is Security Important?:**
 
 * Earning is difficult, but losing is extremely easy. To lose everything and have to start over again is very difficult.
 * Status is what makes one distinct or different from others. Organizations or governments have a lot of information at their fingertips, which is strategically important to them. Conscious of the status. 

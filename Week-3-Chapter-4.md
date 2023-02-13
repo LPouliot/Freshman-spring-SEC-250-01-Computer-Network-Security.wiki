@@ -48,22 +48,36 @@
 
 ### **Authentication and Access Control Layers:**
 
+* Access control provides limits on who can access which resources and what can be done about it. The user needs to be identified before he can be given access to the organizational information.
+
+* Access must first be granted by administrative policies, then the technical controls, and finally, physical access.
+
+![Screenshot_20230213_111900](https://user-images.githubusercontent.com/113251856/218512841-6d5621b4-51df-46b2-9b3d-2c82ad2d5066.png)
+
 ### **Discretionary Access Control (DAC):**
+
+* The access control is based on the owner’s discretion. 
+
+* The owner of the resource can decide to whom he/she should grant permission to access, and exactly what they are allowed to access.
+
+* This is the most common model used in most of the file-sharing utilities both in the Microsoft operating system and in UNIX.
+
+*  In DAC, permission is granted to those who need access and it is classified as a “need-to-know” access model.
 
 ### **Mandatory Access Control (MAC)**
 
+* Usually a group or a set of people are provided access based on the clearance given to a specific level of access depending on the classification of information/data.
+
+* People with a higher status don't mean they will be granted access without any restriction. In such a system, they are required to access the documents or information only on a “need-to-know” or a “need-to-use” basis to fulfill their job-related responsibilities.
+
+* Model implemented in government organizations where the access depends on the sensitivity of the documents (secret, top secret, etc.), and the responsibilities of the individuals who are working on the project are clearly defined.
+
+![Screenshot_20230213_112539](https://user-images.githubusercontent.com/113251856/218514380-2941bbe5-6d4d-4b2b-ae05-90690337794a.png)
+
 ### **Role-Based Access Control (RBAC):**
 
-### **Attribute-Based Access Control:**
+* 
 
-### **Access Control Lists (ACLs):**
-
-### **File System ACLs:**
-
-### **Network ACLs:**
-
-### **AAA Framework:**
-
-### **IDAM:**
+### **Attribute-Based Access Control (ABAC):**
 
 ### **Chapter Summary:**

@@ -1,7 +1,8 @@
 # Notes:
 ## **Chapter Two: Key Concepts and Principles**
 
-Introduction:
+### **Introduction:**
+
 * Information security refers to the processes and methodologies that are designed to protect sensitive information or data from unauthorized access, use, misuse, disclosure, modification, destruction, or disruption.
 - The terms “information security,” “computer security,” “data security,” and “information assurance” are frequently used interchangeably. 
 - Protect the Confidentiality, Integrity, and Availability (CIA) of data.
@@ -20,7 +21,7 @@ Security Threats:
 - The threat can be from ‘insiders’ who are within the organization, or from outsiders who are outside the organization. Studies show that 80% of security incidents are coming from insiders.
 - One of the important ways they are categorized is based on the “origin of threat,” namely external threats and internal threats.
 
-External and Internal Threats:
+### **External and Internal Threats:**
 
 - **External:** Originate from outside the organization, primarily from the environment in which the organization operates.
 - physical threats, network security threats, communication threats, human threats, software threats, and legal threats. 
@@ -39,24 +40,24 @@ SABSA® ( SABSA® is a registered trademark of The SABSA Institute which governs
 - NIST Special Publication 800-39: Managing Information Security Risk: Organization, Mission, and Information System View complemented by 800-53 Revision 4: Security and Privacy Controls for Federal Information Systems and Organizations.
 - SABSA® ( SABSA® is a registered trademark of The SABSA Institute which governs and co-ordinates the worldwide development of the SABSA Method.)
 
-Pillars of Security:
+### **Pillars of Security:**
 
 ![Screenshot_20230130_094823](https://user-images.githubusercontent.com/113251856/215650090-2674dffb-e52a-48a8-81ee-d59b702cb66b.png)
 
-Important information security roles and responsibilities:
+### **Important information security roles and responsibilities:**
 ![Screenshot_20230130_095156](https://user-images.githubusercontent.com/113251856/215650708-9d448b39-4561-418f-bf64-62e5d24372b5.png)
 ![Screenshot_20230130_095206](https://user-images.githubusercontent.com/113251856/215650712-962fa598-a89c-4f5f-9c66-5eb4de056e27.png)
 ![Screenshot_20230130_095217](https://user-images.githubusercontent.com/113251856/215650721-2f8d8632-ce21-4ea8-a2e3-479de1fcc345.png)
 ![Screenshot_20230130_095227](https://user-images.githubusercontent.com/113251856/215650728-6d68001f-3710-46e7-b096-cfc434992104.png)
 ![Screenshot_20230130_095235](https://user-images.githubusercontent.com/113251856/215650735-3f3cd14f-1bd4-41ab-b818-0b95d9a17934.png)
 
-Important Note:
+### **Important Note:**
 - The CIA triad is one of the most important models of information security which specifies the important properties or characteristics of information assets, without which, an understanding of information security is not possible. However, the importance of the CIA triad has increased in recent years because of the way we input, transfer, or store information. Mainly, “confidentiality” has taken a bigger beating compared to the other properties.
 ![Screenshot_20230130_095559](https://user-images.githubusercontent.com/113251856/215651257-965218d6-9d95-4c55-a4e9-3ece8eb1cda1.png)
 
 
 
-Chapter Summary
+### **Chapter Summary**
 
 - In this chapter, we attempted to lay a strong foundation for the next few chapters. We explored four important layers of information security, namely Physical Security (which includes Hardware Security), Network Security (which includes Communications Security), Software Security (which includes Operating System Security, Applications Security and Security of Utilities/Tools), and Human Security (which is people) related. We saw how each of these layers contribute to overall information security at any organization. We also saw how the policies, procedures, and processes contribute to the overall scheme of information security. Through a context diagram, we also depicted various important controls of each of these layers.
 We explored various security threats and categorized them into external threats and internal threats based on the origin of these threats. Then we identified some of the important external and internal threats under each of the layers, including Physical Security, Network Security, Software Security, and Human Security.

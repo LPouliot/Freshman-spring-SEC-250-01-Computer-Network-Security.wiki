@@ -41,7 +41,9 @@
 
 * Three Methods: 
 > **Network Access** – _Users on a network can access all the resources on the network. Hence, network access also needs to be restricted, protected, and monitored. For example, users who can access the HR and finance department LAN can be restricted._
+
 > **System Access** – _Users accessing the systems on the network. It can be one of the servers, printers, or any other shared device on the network. Access to these devices should be restricted, protected, and monitored continuously._
+
 > **Data Access** – _Users constantly accessing data on the network resource. Users accessing and modifying files, documents, and databases. Any data that is being accessed should be restricted, protected, and monitored._
 
 ### **Authentication and Access Control Layers:**

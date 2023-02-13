@@ -16,7 +16,7 @@
 
 ![Screenshot_20230130_092736](https://user-images.githubusercontent.com/113251856/215646203-bdee06a5-b30c-4a6c-a513-cddf7bc9a232.png)
 
-Security Threats:
+### **Security Threats:**
 
 - The threat can be from ‘insiders’ who are within the organization, or from outsiders who are outside the organization. Studies show that 80% of security incidents are coming from insiders.
 - One of the important ways they are categorized is based on the “origin of threat,” namely external threats and internal threats.
@@ -33,7 +33,8 @@ Security Threats:
 
 ![Screenshot_20230130_094328](https://user-images.githubusercontent.com/113251856/215649402-b7bf25a0-92c0-4808-8c35-7a78f2aabc7e.png)
 
-Security Frameworks that are provided by various standards or models or methodologies"
+### **Security Frameworks that are provided by various standards or models or methodologies:**
+
 - An Information Security Management Systems Framework provided by Information Technology – security techniques – information security management systems – requirements (ISO/IEC 27001:2013) supported by Information Technology – security techniques – code of practice for information security controls (ISO/IEC 27002:2013) and related standards.
 NIST Special Publication 800-39: Managing Information Security Risk: Organization, Mission, and Information System View complemented by 800-53 Revision 4: Security and Privacy Controls for Federal Information Systems and Organizations.
 SABSA® ( SABSA® is a registered trademark of The SABSA Institute which governs and co-ordinates the worldwide development of the SABSA Method.)
@@ -69,6 +70,6 @@ We discussed the CIA triad (which was the traditionally accepted model of inform
 
 - We suggested one approach for effectively implementing information security in any organization, that is, both a new organization and an existing organization. We elaborated upon the need for risk assessment and the various frameworks for risk assessment, importance of appropriate planning, and the need for having robust information security architecture, periodical gap analysis, and the need for execution discipline in operations, the importance of regular monitoring, the importance of legal compliance and periodic audits, and crisis management.
 
-Citation:
+### **Citation:**
 
 Apress. “CHAPTER 3 Key Concepts and Principles.” Champlain College Library, 2014, https://learning-oreilly-com.cobalt.champlain.edu/library/view/the-infosec-handbook/9781430263838/9781430263821_Ch03.xhtml#Sec41. 

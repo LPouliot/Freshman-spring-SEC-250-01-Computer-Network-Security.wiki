@@ -14,5 +14,11 @@
 
 ***
 ## Week 4: Software Security 
+[Chapter 6 Reading](https://github.com/LPouliot/Freshman-spring-SEC-250-01-Computer-Network-Security/wiki/Week-4-Chapter-6)
+
+***
+## Week 5: Malicious Software
 
 
+***
+## Week 6: Cryptography

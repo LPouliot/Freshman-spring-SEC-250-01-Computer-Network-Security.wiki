@@ -22,3 +22,8 @@
 
 ***
 ## Week 6: Cryptography
+
+
+***
+## Week 7: Midterm
+

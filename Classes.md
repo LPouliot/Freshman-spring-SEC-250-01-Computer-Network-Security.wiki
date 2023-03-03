@@ -26,4 +26,4 @@
 
 ***
 ## Week 7: Midterm
-
+[Study Guide](https://docs.google.com/document/d/1C6P5LG-NJHkmhuTNI_EmKJbbZksD_h89Jm4B8M0GJeY/edit)

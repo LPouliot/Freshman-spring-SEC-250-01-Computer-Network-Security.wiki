@@ -18,12 +18,15 @@
 
 ***
 ## Week 5: Malicious Software
-
+[Chapter 7 Reading](https://github.com/LPouliot/Freshman-spring-SEC-250-01-Computer-Network-Security/wiki/Week-5-Chapter-7)
 
 ***
 ## Week 6: Cryptography
-
+[Chapter 8 Reading](https://github.com/LPouliot/Freshman-spring-SEC-250-01-Computer-Network-Security/wiki/Week-6-Chapter-8)
 
 ***
 ## Week 7: Midterm
 [Study Guide](https://docs.google.com/document/d/1C6P5LG-NJHkmhuTNI_EmKJbbZksD_h89Jm4B8M0GJeY/edit)
+
+***
+## Week 8: VPNs

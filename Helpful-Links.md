@@ -21,3 +21,7 @@ Online:
 
 > The TCP/IP Guide ([http://tcpipguide.com/free/index.htm](http://tcpipguide.com/free/index.htm)): Consider one of THE books for TCP/IP protocols. It's deep, but a solid reference ... 1,616 pages of sheer awesomeness that intimates mere non-cyber mortals. 
 RFCs via IETF ([https://www.rfc-editor.org/search/rfc_search.php](https://www.rfc-editor.org/search/rfc_search.php)): The "technical specification documentation" for protocols, created by the folk who built them.
+
+> [Nmap Options Reference](https://svn.nmap.org/nmap/docs/nmap.usage.txt)
+
+> [Wireshark Filters](https://wiki.wireshark.org/DisplayFilters)

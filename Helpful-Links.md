@@ -1,0 +1,14 @@
+With our lecture + lab around various protocols, several folk wanted to learn more about some self-study resources. So here is a quick list of free items which can help out: 
+
+ 
+
+Via our library ([https://library.champlain.edu/](https://library.champlain.edu/)): 
+
+Teach Yourself TCP/IP in 24 Hours: 24 chapters which provide a good on-ramp into the area.
+TCP/IP Illustrated: Protocols with pictures! (Sorry, no pop-ups though ...)
+ 
+
+Online:
+
+The TCP/IP Guide ([http://tcpipguide.com/free/index.htm](http://tcpipguide.com/free/index.htm)): Consider one of THE books for TCP/IP protocols. It's deep, but a solid reference ... 1,616 pages of sheer awesomeness that intimates mere non-cyber mortals. 
+RFCs via IETF ([https://www.rfc-editor.org/search/rfc_search.php](https://www.rfc-editor.org/search/rfc_search.php)): The "technical specification documentation" for protocols, created by the folk who built them.

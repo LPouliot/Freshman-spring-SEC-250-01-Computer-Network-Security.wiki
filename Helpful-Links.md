@@ -10,7 +10,7 @@
 
 > [RSA Encryption ](https://www.khanacademy.org/computing/computer-science/cryptography/modern-crypt/v/intro-to-rsa-encryption)
 
-## With our lecture + lab around various protocols, several folk wanted to learn more about some self-study resources. So here is a quick list of free items which can help out: 
+### With our lecture + lab around various protocols, several folk wanted to learn more about some self-study resources. So here is a quick list of free items which can help out: 
 
 > Via our library ([https://library.champlain.edu/](https://library.champlain.edu/)): 
 

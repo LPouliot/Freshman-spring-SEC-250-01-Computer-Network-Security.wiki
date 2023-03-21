@@ -1,3 +1,7 @@
+## > [Midterm Kahoot ](https://github.com/Hsanokklis/2022-2023-Tech-journal/wiki/Midterm-Kahoot)
+## > [Midterm Quizlet](https://quizlet.com/274092194/sec-250-midterm-flash-cards/)
+## > [Final Quizlet](https://quizlet.com/204597030/sec-250-final-exam-flash-cards/)
+
 > [ Download XAMPP](https://champlain.instructure.com/courses/2028042/modules/items/95438657)
 
 > [Download DVWA](https://github.com/digininja/DVWA)

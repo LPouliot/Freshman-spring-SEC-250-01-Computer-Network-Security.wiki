@@ -29,3 +29,5 @@ RFCs via IETF ([https://www.rfc-editor.org/search/rfc_search.php](https://www.rf
 > [Nmap Options Reference](https://svn.nmap.org/nmap/docs/nmap.usage.txt)
 
 > [Wireshark Filters](https://wiki.wireshark.org/DisplayFilters)
+
+> [How to fix vmci0.present error in VMware.](https://champlain.instructure.com/courses/2028042/discussion_topics/12136778)

@@ -1,1 +1,42 @@
-W
+# Notes:
+## **Chapter Ten 7 Eleven: Firewalls & Intrusion Detection and Prevention Systems**
+
+### **Link to Chapters:** https://learning-oreilly-com.cobalt.champlain.edu/library/view/the-infosec-handbook/9781430263838/9781430263821_Ch10.xhtml & https://learning-oreilly-com.cobalt.champlain.edu/library/view/the-infosec-handbook/9781430263838/9781430263821_Ch11.xhtml 
+
+### **Chapter Summary: 10**
+
+> We discussed how the Internet has transformed the way we carry out our business.  While the Internet has substantial benefits we explored the fact that all these applications also expose the individuals and organizations to the information security risk.  We then looked into the types of network attacks, including network access attacks, denial of service attacks, and reconnaissance attacks. We also looked at how insiders and outsiders potentially pose huge risks to organizations.
+
+> We explored how we can protect the network and in turn get ourselves protected.  We started the discussion of security of the network from the discussion on the “closed networks” implemented when there was no outside connectivity and no World Wide Web.  We then looked into the fact as to how the development of World Wide Web and the applications thereon led to the necessity to allow connectivity from internal networks to the external network and vice versa.  Hence, today, an enterprise network demands an “Open Network” with the flexibility to connect to the Internet and web applications, and to support telecommuters and mobile sales force, accessing mobile devices and much more.  Then we looked into how this can lead to attacks on the networks by hackers using various tools available easily to them.  We also mentioned that if the security of the network is compromised, there could be serious consequences, such as loss of privacy, breach of confidentiality, theft of identities, and legal liabilities.  Then we mentioned that to protect the network, various devices like Firewalls, Intrusion Detection Systems, Authentication and Access Control devices, and Virtual Private Networks (VPN) are implemented at different layers.
+
+> We discussed what a firewall is.  A network firewall is intended to stop unauthorized users from accessing the network and its services from other external networks. The most common deployment of firewalls is between a trusted network of an organization to an untrusted network, typically the Internet.  We then discussed the basic functions of firewall, including basic packet filtering, stateful packet filtering, and application level gateways (proxies).  We then went on to discuss packet filtering and how packet filters allow or deny network traffic.  Further, we elaborated as to how packet filtering firewalls work.  We mentioned the filtering rules and how matching leads to the deny or allow rule to be triggered which in turn leads to dropping of the packet or forwarding of the packet.  We also gave an example of packet filtering rules. We then went on to discuss the advantages and disadvantages of the packet filter firewalls.
+
+> We also discussed the stateful packet filtering firewall, which keeps track of the state of connection flows for all the packets, in both directions and also keeps track of all the IP addresses currently connected to the firewall.  A stateful firewall allows only those packets belonging to an allowed session.  The main advantage of a stateful firewall is that the administrator no longer needs to write broad filtering rules, mentioning all the TCP services to allow or deny. The administrator needs to list the attributes of the flow’s first packet in the rule base and the rest is taken care of by the firewall cache mechanism.
+
+> We also discussed the Network Address Translation (NAT), both the static and dynamic translations pertaining to NAT and Port Address Translation (PAT) and how these features help in protecting the internal network details from the external parties.
+
+> We examined an Application Level Gateway (ALG), how it inspects packets all the way up to the application layer, and determines whether a packet is allowed or denied. It gives higher security than the packet filtering as the inspection is done all the way up to the application.  In this context we discussed that an Application Level Gateway runs independently, copies and forwards information across gateway, and functions as a proxy server. It prevents a direct connection between a trusted server or client and an untrusted host and that proxies are application specific.  We then discussed some of the advantages and limitations of the ALG.
+
+> We discussed firewall deployment architecture.  In this context, we discussed bastion host, DMZ, and multiple firewalls.  Then we went on to look at the personal firewall.  A personal firewall, sometimes referred to as the desktop firewall, is a software-based firewall to protect a single system from intruders.  We also looked at how this helps us.
+
+> We explored some of the firewall-related best practices and then how firewall auditing can be carried out effectively.
+
+
+### **Chapter Summary: 11**
+
+> We first defined intrusion in lay terms. Then we mentioned that IDS helps to detect intrusions and differentiated it from a firewall. We also learned that IDS peels off the packet and inspects it to understand whether the packet has any malicious code or can lead to any malicious activities. We also mentioned that IDS complements a firewall by doing what a firewall cannot do.
+
+> We looked at why we need to use IDS. We mentioned that IDS not only provides alerts on intrusions but also enables us to take appropriate actions including corrective actions, based on root causes, to eliminate such intrusions in the future. We looked into a few of the important terminologies like false positives, true positives, false negatives, and true negatives in the context of the results of IDS.
+
+> We then explored both the important types of IDS: host-based IDS and network-based IDS/IPS. We went through the details of host-based IDS including how it monitors the access to the system, its application, and sends alerts for any unusual activities. We then explained that it constantly monitors event logs, system logs, application logs, user policy enforcement, rootkit detection, file integrity, and other intrusions to the system. We then explained how the changes in logs can be interpreted by IDS and alerts are provided by IDS against any intrusions. We looked into the context of network-based IDS/IPS in that it inspects the network packets and checks against the stored malicious signatures to determine whether a packet has been sent with a malicious intention or not. We then differentiated between IDS and IPS. We further explored the pros and cons of both host-based IDS and network-based IDS/IPS.
+
+> We explained how the signature-based detection and anomaly-based detection are used by IDS to identify the intrusions and provide the alerts. We then explored Protocol Anomaly and Statistical Anomaly Detection. We also looked into the advantages and disadvantages of the Anomaly-based Detection.
+We then explored Stateful Protocol Analysis Detection and listed the pros and cons of this form of detection.
+
+> We explored on the architecture of IDS/IPS. In this context, we looked into the functions of important components of the IDS/IPS like Appliance (Sensors), Database, Management Console, and Signature Update Server, including the need to keep the signatures updated so that the detection is appropriately ensured. We also looked into the important capabilities of the IDS/IPS of needing to have logging capabilities, detection capabilities, prevention capabilities, code viewing, and editing capabilities.
+
+> We then discussed various attacks the IDS/IPS can detect and prevent. We further discussed the various responses of IDS/IPS, including blocking, denying, or dropping a packet; resetting the connection; or reconfiguring the firewall.
+
+> We discussed various modes in which the IDS/IPS can be deployed like SPAN mode, TAP mode, and in-line mode. We also looked at how IPS needs to be supported by wire speed processing in in-line mode.
+
+> We ended the chapter with a final note on how firewall, IDS/IPS, and anti-virus play complementary roles to each other.

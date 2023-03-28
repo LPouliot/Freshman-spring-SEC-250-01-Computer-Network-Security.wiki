@@ -38,4 +38,4 @@
 
 ***
 ### Week 10: Firewalls + IDS/IPS
-
+[Chapter 10/11 Reading](https://github.com/LPouliot/Freshman-spring-SEC-250-01-Computer-Network-Security/wiki/Week-10-Chapter-10-11)

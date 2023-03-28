@@ -12,4 +12,4 @@ We looked into the benefits of VPNs, including cost savings, smooth and seamless
 
 > We also discussed how VPN protocol architecture supports tunneling, data authentication, data integrity, data encryption, and anti-replay services. We then explored each of the protocols like point to point transport protocol (PPTP), layer two tunneling protocol (L2TPv3), generic routing encapsulation (GRE) tunneling protocol, and Internet protocol security (IPSec) in detail. We also looked into the need for Internet key management and how it is ensured.
 
-Finally, we highlighted some of the points to be kept in mind when designing the VPN technology.
+> Finally, we highlighted some of the points to be kept in mind when designing the VPN technology.

@@ -30,7 +30,7 @@
 
 ***
 ## Week 8: VPNs
-
+[Chapter 12 Reading](https://github.com/LPouliot/Freshman-spring-SEC-250-01-Computer-Network-Security/wiki/Week-8-Chapter-12)
 
 ***
 ### Week 9: Network Security

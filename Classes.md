@@ -30,3 +30,12 @@
 
 ***
 ## Week 8: VPNs
+
+
+***
+### Week 9: Network Security
+
+
+***
+### Week 10: Firewalls + IDS/IPS
+

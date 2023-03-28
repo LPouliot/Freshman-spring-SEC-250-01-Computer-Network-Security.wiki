@@ -34,7 +34,7 @@
 
 ***
 ### Week 9: Network Security
-
+[Chapter 9 Reading](https://github.com/LPouliot/Freshman-spring-SEC-250-01-Computer-Network-Security/wiki/Week-9-Chapter-9)
 
 ***
 ### Week 10: Firewalls + IDS/IPS

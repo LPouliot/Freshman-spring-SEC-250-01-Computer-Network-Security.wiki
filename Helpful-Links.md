@@ -33,3 +33,5 @@ RFCs via IETF ([https://www.rfc-editor.org/search/rfc_search.php](https://www.rf
 > [How to fix vmci0.present error in VMware.](https://champlain.instructure.com/courses/2028042/discussion_topics/12136778)
 
 > [Incremental vs Differential Backup, & Full - Explained](https://www.youtube.com/watch?v=o-83E6levzM)
+
+[Strike Plate Placement](https://www.youtube.com/watch?v=-Bazy3Ew6D4)

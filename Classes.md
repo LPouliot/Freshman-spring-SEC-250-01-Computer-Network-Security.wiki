@@ -39,3 +39,17 @@
 ***
 ### Week 10: Firewalls + IDS/IPS
 [Chapter 10/11 Reading](https://github.com/LPouliot/Freshman-spring-SEC-250-01-Computer-Network-Security/wiki/Week-10-Chapter-10-11)
+
+***
+### Week 11: Backups and Cloud Computing
+
+
+***
+### Week 12:Physical Security_Social Engineering
+
+
+***
+### Week 13:Remote Access Assignment
+
+***
+### Week 14:Controls

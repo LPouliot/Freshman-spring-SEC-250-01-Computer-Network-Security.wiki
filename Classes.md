@@ -42,7 +42,7 @@
 
 ***
 ### Week 11: Backups and Cloud Computing
-
+[Chapter 13 Reading](https://github.com/LPouliot/Freshman-spring-SEC-250-01-Computer-Network-Security/wiki/Week-11-Chapter-13)
 
 ***
 ### Week 12:Physical Security_Social Engineering

@@ -34,4 +34,4 @@ RFCs via IETF ([https://www.rfc-editor.org/search/rfc_search.php](https://www.rf
 
 > [Incremental vs Differential Backup, & Full - Explained](https://www.youtube.com/watch?v=o-83E6levzM)
 
-[Strike Plate Placement](https://www.youtube.com/watch?v=-Bazy3Ew6D4)
+> [Strike Plate Placement](https://www.youtube.com/watch?v=-Bazy3Ew6D4)

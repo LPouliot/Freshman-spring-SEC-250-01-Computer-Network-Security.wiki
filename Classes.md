@@ -46,7 +46,7 @@
 
 ***
 ### Week 12:Physical Security_Social Engineering
-
+[Chapter 14 Reading](https://github.com/LPouliot/Freshman-spring-SEC-250-01-Computer-Network-Security/wiki/Week-12-Chapter-14)
 
 ***
 ### Week 13:Remote Access Assignment

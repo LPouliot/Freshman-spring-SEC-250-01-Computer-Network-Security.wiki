@@ -61,3 +61,5 @@ No Reading
 ***
 ### Week 15:Final
 [Helpful Links](https://github.com/LPouliot/Freshman-spring-SEC-250-01-Computer-Network-Security/wiki/Helpful-Links)
+
+[Study Guide](https://docs.google.com/document/d/1-drjXLa-musQ8Zm07i95Q84AXkFpDB-434bVqOv18Uw/edit)

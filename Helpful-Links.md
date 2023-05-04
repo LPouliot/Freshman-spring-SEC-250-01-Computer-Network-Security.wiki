@@ -35,3 +35,19 @@ RFCs via IETF ([https://www.rfc-editor.org/search/rfc_search.php](https://www.rf
 > [Incremental vs Differential Backup, & Full - Explained](https://www.youtube.com/watch?v=o-83E6levzM)
 
 > [Strike Plate Placement](https://www.youtube.com/watch?v=-Bazy3Ew6D4)
+
+> [Ubuntu Linux: Start, Stop, Restart, Reload OpenSSH Server](https://www.cyberciti.biz/faq/howto-start-stop-ssh-server/)
+
+> [How to install Remmina](https://remmina.org/how-to-install-remmina/#)
+
+> [How to setup Open SSH on Kali Linux.docx](https://champlain.instructure.com/courses/2028042/files/256580745?module_item_id=95438813)
+
+> [Edit /etc/ssh/sshd_config file](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/6/html/v2v_guide/preparation_before_the_p2v_migration-enable_root_login_over_ssh)
+
+> [WireShark Display Filters](https://packetlife.net/media/library/13/Wireshark_Display_Filters.pdf)
+
+> [Wireshark Filter Wiki](https://wiki.wireshark.org/CaptureFilters)
+
+> [Example CheatSheet](https://www.sans.org/posters/windows-forensic-analysis/)
+
+> [James Lyne Everyday Cybercrime](https://www.ted.com/talks/james_lyne_everyday_cybercrime_and_what_you_can_do_about_it)
